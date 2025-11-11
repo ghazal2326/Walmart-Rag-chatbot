@@ -1,0 +1,36 @@
+{
+  "faqs": [
+    {
+      "question": "What are Walmart's store hours?",
+      "answer": "Most Walmart stores are open from 6:00 AM to 11:00 PM, but hours may vary by location. Please check your local store for specific hours."
+    },
+    {
+      "question": "Do you offer price matching?",
+      "answer": "Yes, Walmart offers price matching for identical products from select online competitors. Bring proof of the lower price to the store."
+    },
+    {
+      "question": "What is Walmart's return policy?",
+      "answer": "Most items can be returned within 90 days with receipt. Electronics have a 30-day return policy. Some restrictions apply."
+    },
+    {
+      "question": "Do you have curbside pickup?",
+      "answer": "Yes, most Walmart locations offer free curbside pickup. Order through the Walmart app or website."
+    },
+    {
+      "question": "What payment methods do you accept?",
+      "answer": "We accept cash, credit/debit cards, Walmart gift cards, EBT, and Walmart Pay."
+    },
+    {
+      "question": "How can I find a product in store?",
+      "answer": "Use the Walmart app with your store location set to see real-time inventory and aisle locations."
+    },
+    {
+      "question": "Do you offer installation services?",
+      "answer": "Yes, we offer installation services for TVs, tires, and other products through our service partners."
+    },
+    {
+      "question": "What is Walmart+?",
+      "answer": "Walmart+ is our membership program offering free shipping, grocery delivery, fuel discounts, and more for $98/year or $12.95/month."
+    }
+  ]
+}
